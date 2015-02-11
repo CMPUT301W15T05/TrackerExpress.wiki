@@ -17,39 +17,32 @@ Parash - JUnit-
 NOTE: Add any contributions you make here
 
 As a claimant:
-Create claim
-edit claim - exception for editting returned claim
-delete claim
-editting an approved claim
-submit claim
+* Create claim
+* edit claim - exception for editting returned claim
+* delete claim
+* editting an approved claim
+* submit claim
 
-Add an expense item
+* Add an expense item
+* edit an expense item
+* delete an expense item
+* return/deny claim
 
-edit an expense item
-
-delete an expense item
-
-return/deny claim
-
-
-add/take a picture of receipt - exception for above 65536 kb
-
-change picture of receipt
-
-delete picture of receipt
-
+* add/take a picture of receipt - exception for above 65536 kb
+* change picture of receipt
+* delete picture of receipt
 
 * add and remove tags,
 * search by tag / filter,
 * edit tags,
 
 As an approver:
-approve claim
-reject claim
-
+* approve claim
+* reject claim
 
 Classes:
-Claim
-Expense
-Tag
-User
+* Claim
+* Expense
+* Tag
+* User
+* Receipt
