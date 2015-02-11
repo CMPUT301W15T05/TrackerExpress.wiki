@@ -2,14 +2,16 @@ Welcome to the TrackerExpress wiki!
 
 Roles:
 
-Sean - 
+Sean - User test cases
 
-Peter - 
+Peter - JUnit-model (Claim, Expense)
 
-Jesse - 
+Jesse - JUnit-
 
-Rishi - 
+Rishi - Draw all screeens and Draw a user story
 
-Randy - 
+Randy - JUnit-testing lists
 
-Parash - 
+Parash - JUnit-
+
+NOTE: Add any contributions you make here
