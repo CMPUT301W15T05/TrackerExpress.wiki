@@ -22,19 +22,16 @@ As a claimant:
 * delete claim
 * editting an approved claim
 * submit claim
-
 * Add an expense item
 * edit an expense item
 * delete an expense item
 * return/deny claim
-
 * add/take a picture of receipt - exception for above 65536 kb
 * change picture of receipt
 * delete picture of receipt
-
 * add and remove tags
 * search by tag / filter
-* edit tags,
+* edit tags
 
 As an approver:
 * approve claim
