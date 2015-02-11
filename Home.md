@@ -32,8 +32,8 @@ As a claimant:
 * change picture of receipt
 * delete picture of receipt
 
-* add and remove tags,
-* search by tag / filter,
+* add and remove tags
+* search by tag / filter
 * edit tags,
 
 As an approver:
