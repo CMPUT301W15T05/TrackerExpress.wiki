@@ -1,5 +1,22 @@
-Approver - Someone who approves/returns claims
+Glossary
+---
 
-Claimant - Someone who makes claims and submits them
+#####_Expense Item_
+Description of an expense that includes the date, amount spent, currency, category, and reason for the expense. It may also have a photo of a receipt attached to it as supporting documentation. The categories are: _air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal,_ or _supplies_.
+
+#####_Claim_
+A collection of expense items along with a record of destinations and reasons for travel to each destination. A claim ultimately gets submitted to someone for approval.
+
+#####_Tag_  
+A short description (usually one word) associated with a claim used to organize it. Claims may have zero or more tags, and each tag may be associated with zero or more claims.
+
+#####_Claimant_  
+User who intends on creating, modifying, reviewing, or submitting a travel expense claim.
+
+#####_Approver_  
+User that reviews travel claims submitted to them by a claimant, and can send them back to the claimant as approved or denied.
 
 Everyone can be both Approver and Claimant
+
+Information Sources
+---
