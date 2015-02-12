@@ -211,7 +211,7 @@ Test Case 11.1
 
 
 
-####*Use Case 13:* Add and Remove Tags
+####*Use Case 13:* Create Tag
 [use case 13]: #use-case-13-create-tag
 
  | | |
