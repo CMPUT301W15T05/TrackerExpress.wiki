@@ -2,8 +2,14 @@ Glossary
 ---
 
 #####_Expense Item_
-Description of an expense that includes the date, amount spent, currency, category, and reason for the expense. It may also have a photo of a receipt attached to it as supporting documentation. The categories are: _air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal,_ or _supplies_.
+Description of an expense that includes the date, amount spent, currency, category, and reason for the expense. It may also have a photo of a receipt attached to it as supporting documentation.  
 
+#####_Category_  
+The available categories for an expense item are one of _air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal,_ or _supplies_.
+
+#####_Currency_  
+The available currencies for an expense item are one of CAD, USD, EUR, GBP, CHF, JPY, or CNY.
+   
 #####_Claim_
 A collection of expense items along with a record of destinations and reasons for travel to each destination. A claim ultimately gets submitted to someone for approval.
 
