@@ -43,6 +43,8 @@ Test Cases: 10.1
 |Exception 2| Claimant presses 'Cancel'||
 |2.1| System closes Camera and returns to Expense View||
 
+Test Case 11.1
+
 | **Use Case 12** |   **Delete Receipt from Expense Item**  ||
 | ------------|:---------------:|:-------------|
 | *Participating Actors*| Claimant| |
