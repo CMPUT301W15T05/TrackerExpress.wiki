@@ -30,6 +30,28 @@ Peter: 13 14 15
 
 Use Cases
 ---
+
+####*Use Case 3:* Delete claim
+[use case 3]: #use-case-3-delete-claim
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant||
+| *Goal*| Claimant deletes an existing claim||
+|*Trigger* | Claimant Presses 'Delete Claim' Option||
+|*Precondition*| Claim exists/created already (it is shown in the claims listview)||
+|*Postcondition*| Claim is deleted (listview no longer displays the claim) ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays list of Claims| |
+|2| | Claimant long clicks the Claim that they wish to delete|
+|3| System displays a drop down menu containing Edit and Delete button| |
+|4| | Claimant click on the Delete button|
+|5| System opens pop up dialog with 'cancel' and 'Ok' option| |
+|6| | Claimant presses 'Ok' option |
+|Exception 1| Claimant presses 'Cancel' button | |
+|1.1| Return to step 1 | |
+|7| System opens up screen with list of Claims, with claim list updated | |
+
 ####*Use Case 7:* Edit Expense Item
 [use case 7]: #use-case-7-edit-expense-item
 
