@@ -2,7 +2,7 @@ Colons can be used to align columns.
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| col 3 is      | right-aligned  $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
@@ -21,8 +21,8 @@ UML
 
 | Use Case 10 |   Add Receipt to Expense Item  |
 | ------------|:---------------:|:-------------|
-| Participating Actors| Claimant||
-| Goal| Claimant adds Receipt to Expense Item||
+| Participating Actors| Claimant| |
+| Goal| Claimant adds Receipt to Expense Item| |
 |Trigger | Claimant Presses 'Add Receipt' Button||
 |Precondition| Expense Created, Claimant has Phone with camera, has Receipt||
 |Postcondition|Receipt is added to the Expense item||
