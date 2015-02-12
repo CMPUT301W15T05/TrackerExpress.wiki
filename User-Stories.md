@@ -19,7 +19,7 @@ UML
 
 
 
-| Use Case 10 |   Add Receipt to Expense Item  |
+| Use Case 10 |   Add Receipt to Expense Item  ||
 | ------------|:---------------:|:-------------|
 | Participating Actors| Claimant| |
 | Goal| Claimant adds Receipt to Expense Item| |
