@@ -18,5 +18,5 @@ Classes:
 * User
 * Receipt
 
-um,activity pics: http://imgur.com/qmaOErW,zgrOEGd#0
+uml,activity pics: http://imgur.com/qmaOErW,zgrOEGd#0
 http://imgur.com/qmaOErW,zgrOEGd#1
