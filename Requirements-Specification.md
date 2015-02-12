@@ -15,7 +15,7 @@ Overview
 10 | [Add a picture of receipt][use case 10] | 6.1
 11 | [Change picture of receipt][use case 11] | 6.2
 12 | [Delete picture of receipt][use case 12] | 6.3
-13 | [Creatde tag][use case 13] | 3.1
+13 | [Create tag][use case 13] | 3.1
 14 | [Search by tag / filter][use case 14] | 3.2, 3.3
 15 | [Edit tag][use case 15] | 3.2
 16 | [Delete tag][use case 16] | 3.2
@@ -234,7 +234,7 @@ Test Case 11.1
 
 
 ####*Use Case 14:* Search by tag / filter
-[use case 14]: #use-case-14-search-by-tag-filter
+[use case 14]: #use-case-14-search-by-tag-/-filter
 
  | | |
 | ------------|:---------------|:-------------|
