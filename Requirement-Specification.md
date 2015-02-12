@@ -12,9 +12,9 @@ Overview
 7 | Edit expense item | 4.5, 4.6, 5.1
 8 | Delete expense item | 4.7
 9 | Return/deny claim | 8.7
-10 | [Add a picture of receipt](#use-case-10-add-receipt-to-expense-item) | 6.1
-11 | Change picture of receipt | 6.2
-12 | Delete picture of receipt | 6.3
+10 | [Add a picture of receipt](#use-case-10) | 6.1
+11 | [Change picture of receipt](#use-case-11) | 6.2
+12 | [Delete picture of receipt](#use-case-12) | 6.3
 13 | Add and remove tags | 3.1, 3.2
 14 | Search by tag / filter | 3.2, 3.3
 15 | Edit tags | 3.2
@@ -50,7 +50,9 @@ Peter: 13 14 15
 
 Test Cases: 10.1
 
-| **Use Case 11** |   **Change Receipt in Expense Item**  ||
+####*Use Case 11:* Change Receipt in Expense Item
+
+ | | | 
 | ------------|:---------------:|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant changes Receipt in Expense Item| |
@@ -71,7 +73,9 @@ Test Cases: 10.1
 
 Test Case 11.1
 
-| **Use Case 12** |   **Delete Receipt from Expense Item**  ||
+####*Use Case 12:* Delete Receipt from Expense Item
+
+ | | |
 | ------------|:---------------:|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant deletes Receipt from Expense Item| |
