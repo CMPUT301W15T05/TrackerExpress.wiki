@@ -1,7 +1,7 @@
 ###Welcome to the TrackerExpress wiki!
 ---
 
-[test test!](../../blob/master/TrackerExpress/res/drawable-xxhdpi/ic_launcher.png)
+[test test!](../blob/master/TrackerExpress/res/drawable-xxhdpi/ic_launcher.png)
 
 Roles:
 
