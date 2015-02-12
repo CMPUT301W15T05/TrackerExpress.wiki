@@ -21,6 +21,7 @@ Overview
 16 | Approve claim | 8.1 - 8.6, 8.8
  | Unassigned user stories | 1.6, 4.8, 6.4, 9.1
 
+**Who's doing each case:**  
 Randy: 1 2 3  
 Jesse: 4 5 6 16  
 Parash: 7 8 9  
