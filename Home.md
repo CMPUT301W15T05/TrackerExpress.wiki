@@ -2,40 +2,39 @@ Welcome to the TrackerExpress wiki!
 
 Roles:
 
-Sean - User test cases
-
-Peter - JUnit-model (Claim, Expense)
-
-Jesse - JUnit-
-
-Rishi - Draw all screeens and Draw a user story
-
-Randy - JUnit-testing lists
-
-Parash - JUnit-
-
+Sean - User test cases  
+Peter - JUnit-model (Claim, Expense)  
+Jesse - JUnit-  
+Rishi - Draw all screeens and Draw a user story  
+Randy - JUnit-testing lists  
+Parash - JUnit-  
 NOTE: Add any contributions you make here
 
-As a claimant:
-* 1.Create claim - Randy
-* 2.edit claim - exception for editting returned claim
-* 3.delete claim
-* 4.editting an approved claim - Jesse
-* 5.submit claim
-* 6.Add an expense item
-* 7.edit an expense item - Parash
-* 8.delete an expense item
-* 9.return/deny claim
-* 10.add/take a picture of receipt - exception for above 65536 kb - Sean
-* 11.change picture of receipt
-* 12.delete picture of receipt
-* 13.add and remove tags - Peter
-* 14.search by tag / filter
-* 15.edit tags
+ | Use Case | User Stories
+--- | --- | ---  
+1 | Create claim | 1.1, 1.2
+2 | Edit claim | 1.3, 1.4, 2.1, 2.2
+3 | Delete claim | 1.5
+4 | Edit approved claim | 7.3 - 7.5
+5 | Submit claim | 7.1, 7.2
+6 | Add expense item | 4.1 - 4.4
+7 | Edit expense item | 4.5, 4.6, 5.1
+8 | Delete expense item | 4.7
+9 | Return/deny claim | 8.7
+10 | Add a picture of receipt | 6.1
+11 | Change picture of receipt | 6.2
+12 | Delete picture of receipt | 6.3
+13 | Add and remove tags | 3.1, 3.2
+14 | Search by tag / filter | 3.2, 3.3
+15 | Edit tags | 3.2
+16 | Approve claim | 8.1 - 8.6, 8.8
+ | Unassigned user stories | 1.6, 4.8, 6.4, 9.1
 
-As an approver: - jesse
-* 16.approve claim
-* 17.reject claim
+Randy: 1 2 3  
+Jesse: 4 5 6 16  
+Parash: 7 8 9  
+Sean: 10 11 12  
+Peter: 13 14 15  
 
 Classes:
 * Claim
