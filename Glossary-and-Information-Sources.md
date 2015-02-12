@@ -16,7 +16,7 @@ User who intends on creating, modifying, reviewing, or submitting a travel expen
 #####_Approver_  
 User that reviews travel claims submitted to them by a claimant, and can send them back to the claimant as approved or denied.
 
-Everyone can be both Approver and Claimant
+**NOTE:** Everyone can be both Approver and Claimant
 
 Information Sources
 ---
