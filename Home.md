@@ -53,4 +53,4 @@ Classes:
 * User
 * Receipt
 
-gantt chart:https://teamgantt.com
+gantt chart:https://teamgantt.com * See Project Part 2 page
