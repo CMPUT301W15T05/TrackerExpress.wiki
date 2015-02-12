@@ -5,7 +5,7 @@ Overview
 --- | --- | ---  
 1 | Create claim | 1.1, 1.2
 2 | Edit claim | 1.3, 1.4, 2.1, 2.2
-3 | Delete claim | 1.5
+3 | [Delete claim][use case 3] | 1.5
 4 | Edit approved claim | 7.3 - 7.5
 5 | Submit claim | 7.1, 7.2
 6 | Add expense item | 4.1 - 4.4
