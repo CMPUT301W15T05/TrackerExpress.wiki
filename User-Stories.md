@@ -22,6 +22,8 @@ UML
 |Exception 2| Claimant presses 'Cancel'||
 |2.1| System closes Camera and returns to Expense View||
 
+Test Cases: 10.1, 10.2
+
 | **Use Case 11** |   **Change Receipt in Expense Item**  ||
 | ------------|:---------------:|:-------------|
 | *Participating Actors*| Claimant| |
