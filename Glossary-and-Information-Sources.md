@@ -20,3 +20,6 @@ Everyone can be both Approver and Claimant
 
 Information Sources
 ---
+
+Useful Links:  
+[Gantt Chart maker](https://teamgantt.com)
