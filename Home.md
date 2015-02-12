@@ -1,4 +1,7 @@
-Welcome to the TrackerExpress wiki!
+###Welcome to the TrackerExpress wiki!
+---
+
+[test test!](../../blob/master/TrackerExpress/res/drawable-xxhdpi/ic_launcher.png)
 
 Roles:
 
@@ -10,7 +13,7 @@ Randy - JUnit-testing lists
 Parash - JUnit-  
 NOTE: Add any contributions you make here
 
- | Use Case | User Stories
+ | Use Case | [User Stories](https://eclass.srv.ualberta.ca/mod/page/view.php?id=1356643 "Project Problem Description")
 --- | --- | ---  
 1 | Create claim | 1.1, 1.2
 2 | Edit claim | 1.3, 1.4, 2.1, 2.2
