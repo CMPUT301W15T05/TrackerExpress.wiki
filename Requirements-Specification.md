@@ -15,7 +15,7 @@ Overview
 10 | [Add a picture of receipt][use case 10] | 6.1
 11 | [Change picture of receipt][use case 11] | 6.2
 12 | [Delete picture of receipt][use case 12] | 6.3
-13 | Add and remove tags | 3.1, 3.2
+13 | [Add and remove tags][use case 13] | 3.1, 3.2
 14 | Search by tag / filter | 3.2, 3.3
 15 | Edit tags | 3.2
 16 | Approve claim | 8.1 - 8.6, 8.8
@@ -208,3 +208,24 @@ Test Case 11.1
 |5| System changes 'Edit Receipt' To 'Add Receipt'||
 |Exception 1| Claimant presses 'Cancel'| |
 |1.1| Return to Expense Item view||
+
+
+
+####*Use Case 13:* Add and Remove Tags
+[use case 13]: #use-case-13-create-tag
+
+ | | |
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant creates a tag| |
+|*Trigger* | Claimant Presses the 'New Tag' Button||
+|*Precondition*| None||
+|*Postcondition*| A tag now exists||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1| A window pops up, with an EditText and a button||
+|2| |Claimant enters some text|
+|3| |Presses "OK"|
+|4| Window disappears||
+|5| Tags list is updated with new tag||
+|Exception 1| |Claimant touches outside of window |
+|1.1| System closes window without adding tag||
