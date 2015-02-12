@@ -52,6 +52,7 @@ Peter: 13 14 15
 Test Cases: 10.1
 
 ####*Use Case 11:* Change Receipt in Expense Item
+[use case 11]: #use-case-11-change-receipt-in-expense-item
 
  | | | 
 | ------------|:---------------:|:-------------|
@@ -75,6 +76,7 @@ Test Cases: 10.1
 Test Case 11.1
 
 ####*Use Case 12:* Delete Receipt from Expense Item
+[use case 12]: #use-case-12-delete-receipt-from-expense-item
 
  | | |
 | ------------|:---------------:|:-------------|
