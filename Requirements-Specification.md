@@ -4,7 +4,7 @@ Overview
  | Use Case | [User Stories](https://eclass.srv.ualberta.ca/mod/page/view.php?id=1356643 "Project Problem Description")
 --- | --- | ---  
 1 | Create claim | 1.1, 1.2
-2 | Edit claim | 1.3, 1.4, 2.1, 2.2
+2 | [Edit claim][use case 2] | 1.3, 1.4, 2.1, 2.2
 3 | [Delete claim][use case 3] | 1.5
 4 | Edit approved claim | 7.3 - 7.5
 5 | Submit claim | 7.1, 7.2
@@ -30,6 +30,27 @@ Peter: 13 14 15
 
 Use Cases
 ---
+
+####*Use Case 2:* Edit Claim
+[use case 2]: #use-case-2-edit-claim
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant edits an existing expense claim| |
+|*Trigger* | Claimant Presses 'Edit claim' Option||
+|*Precondition*| Claim exists/created already (it is shown in the claims listview)||
+|*Postcondition*| Claim is changed to user's desire ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays list of Claims| |
+|2| | Claimant long clicks Claim that they wish to edit|
+|3| System displays a drop down menu containing 'Edit' and 'Delete' button| |
+|4| | Claimant presses the 'Edit' button|
+|5| System opens up pop up screen with claim details already in editable fields along with a 'Save' and 'Cancel' button | |
+|6| | Claimant edits fields to their desire and presses 'Save' button |
+|Exception 1| Claimant presses 'Cancel' button | |
+|1.1| Return to step 1 | |
+|7| System opens up screen with list of claims, with claim updated by the order of date of travel| |
 
 ####*Use Case 3:* Delete claim
 [use case 3]: #use-case-3-delete-claim
