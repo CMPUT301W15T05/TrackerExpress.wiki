@@ -17,7 +17,7 @@ Overview
 12 | [Delete picture of receipt][use case 12] | 6.3
 13 | [Create tag][use case 13] | 3.1
 14 | [Search by tag][use case 14] | 3.2, 3.3
-15 | [Edit tag][use case 15] | 3.2
+15 | [Rename tag][use case 15] | 3.2
 16 | [Delete tag][use case 16] | 3.2
 17 | Approve claim | 8.1 - 8.6, 8.8
  | Unassigned user stories | 1.6, 4.8, 6.4, 9.1
@@ -247,3 +247,44 @@ Test Case 11.1
 |1| Check box becomes checked||
 |2| | Claimant goes to "My Claims" tab|
 |3| The claims list contains just the correct claim| |
+
+
+
+####*Use Case 15:* Rename Tag
+[use case 15]: #use-case-15-rename-tag
+
+ | | |
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant renames a tag| |
+|*Trigger* | Claimant long touches a tag||
+|*Precondition*| Tag exists||
+|*Postcondition*| Tag is renamed||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1| A context menu appears with a "Rename" button||
+|2| | Claimant presses that button|
+|3| A window pops up, with an EditText view and a button||
+|4| |Claimant enters some text|
+|5| |Presses "OK"|
+|6| Window disappears||
+|7| Tag has been renamed||
+|Exception 1| |Claimant touches outside of window |
+|1.1| System closes window without renaming tag||
+
+
+
+####*Use Case 16:* Delete Tag
+[use case 16]: #use-case-16-delete-tag
+
+ | | |
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant deletes a tag| |
+|*Trigger* | Claimant long touches a tag||
+|*Precondition*| Tag exists||
+|*Postcondition*| Tag is deleted||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1| A context menu appears with a "Delete" button||
+|2| | Claimant presses that button|
+|3| Window closes||
+|4| Tag is gone||
