@@ -1,6 +1,3 @@
-Release Planning
----
-
 ![](http://i.imgur.com/00ztRlk.png?1)
 
 Link: http://imgur.com/00ztRlk
