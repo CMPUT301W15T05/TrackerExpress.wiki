@@ -15,10 +15,11 @@ Overview
 10 | [Add a picture of receipt][use case 10] | 6.1
 11 | [Change picture of receipt][use case 11] | 6.2
 12 | [Delete picture of receipt][use case 12] | 6.3
-13 | [Add and remove tags][use case 13] | 3.1, 3.2
-14 | Search by tag / filter | 3.2, 3.3
-15 | Edit tags | 3.2
-16 | Approve claim | 8.1 - 8.6, 8.8
+13 | [Create tag][use case 13] | 3.1
+14 | [Search by tag / filter][use case 14] | 3.2, 3.3
+15 | [Edit tag][use case 15] | 3.2
+16 | [Delete tag][use case 16] | 3.2
+17 | Approve claim | 8.1 - 8.6, 8.8
  | Unassigned user stories | 1.6, 4.8, 6.4, 9.1
 
 **Who's doing each case:**  
@@ -26,7 +27,7 @@ Randy: 1 2 3
 Jesse: 4 5 6 16  
 Parash: 7 8 9  
 Sean: 10 11 12  
-Peter: 13 14 15  
+Peter: 13 14 15 16 
 
 Use Cases
 ---
@@ -222,10 +223,27 @@ Test Case 11.1
 |*Precondition*| None||
 |*Postcondition*| A tag now exists||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
-|1| A window pops up, with an EditText and a button||
+|1| A window pops up, with an EditText view and a button||
 |2| |Claimant enters some text|
 |3| |Presses "OK"|
 |4| Window disappears||
 |5| Tags list is updated with new tag||
 |Exception 1| |Claimant touches outside of window |
 |1.1| System closes window without adding tag||
+
+
+
+####*Use Case 14:* Search by tag / filter
+[use case 14]: #use-case-14-search-by-tag-filter
+
+ | | |
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant filters by a tag| |
+|*Trigger* | Claimant checks the box next to a tag||
+|*Precondition*| Tag exists, and there is one claim with the tag and one without||
+|*Postcondition*| Just the one with the tag is visible||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1| Check box becomes checked||
+|2| | Claimant goes to "My Claims" tab|
+|3| The claims list contains just the correct claim| |
