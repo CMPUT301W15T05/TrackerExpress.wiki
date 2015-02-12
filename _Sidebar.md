@@ -1,7 +1,7 @@
 ####Contents
 ---
-* [Part 2](Project-Part-2)  
- * [Requirement Specification](Project-Part-2)
- * [User Interface Mockup and Storyboard](Project-Part-2)
+* Part 2  
+ * [Requirement Specification](Requirement-Specification)
+ * [User Interface Mockup and Storyboard](User-Interface-Mockup-and-Storyboard)
  * [Release Planning](Release-Planning)
- * [Glossary and Information Sources](Project-Part-2)
+ * [Glossary and Information Sources](Glossary-and-Information-Sources)
