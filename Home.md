@@ -6,7 +6,7 @@ Roles:
 Sean - User test cases  
 Peter - JUnit-model (Claim, Expense)  
 Jesse - JUnit-  
-Rishi - Draw all screeens and Draw a user story  
+Rishi - Create mockup and draw a user story  
 Randy - JUnit-testing lists  
 Parash - JUnit-  
 NOTE: Add any contributions you make here
@@ -17,5 +17,3 @@ Classes:
 * Tag
 * User
 * Receipt
-
-gantt chart:https://teamgantt.com * See Project Part 2 page
