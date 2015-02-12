@@ -21,8 +21,8 @@ UML
 
 | Use Case 10 |   Add Receipt to Expense Item  |
 | ------------|:---------------:|:-------------|
-| Participating Actors| Claimant|
-| Goal| Claimant adds Receipt to Expense Item|
+| Participating Actors| Claimant||
+| Goal| Claimant adds Receipt to Expense Item||
 |Trigger | Claimant Presses 'Add Receipt' Button|
 |Precondition| Expense Created, Claimant has Phone with camera, has Receipt|
 |Postcondition|Receipt is added to the Expense item|
