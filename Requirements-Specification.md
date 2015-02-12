@@ -28,6 +28,8 @@ Parash: 7 8 9
 Sean: 10 11 12  
 Peter: 13 14 15  
 
+Use Cases
+---
 ####*Use Case 7:* Edit Expense Item
 [use case 7]: #use-case-7-edit-expense-item
 
