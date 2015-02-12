@@ -1,6 +1,9 @@
 Welcome to the TrackerExpress wiki! ![alt text](https://github.com/CMPUT301W15T05/TrackerExpress/blob/master/TrackerExpress/res/drawable-xhdpi/ic_launcher.png "Choo Choo!")
 ---
 
+####Contents
+
+[Part 2](#part-2)
 
 ###Part 2
 
