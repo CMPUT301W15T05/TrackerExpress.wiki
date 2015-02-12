@@ -22,5 +22,6 @@ Information Sources
 ---
 
 Useful Links:  
-[Gantt Chart maker](https://teamgantt.com)
-[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[Gantt Chart maker](https://teamgantt.com)  
+[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
+[Horizontally Scrollable items in Vertical ListView](http://stackoverflow.com/questions/4851896/android-how-can-i-make-horizontally-scrollable-items-in-a-vertical-listview)  
