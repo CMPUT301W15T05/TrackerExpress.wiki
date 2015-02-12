@@ -1,5 +1,5 @@
-Timeline for use cases - assign times
-UML
+Overview
+---
 
  | Use Case | [User Stories](https://eclass.srv.ualberta.ca/mod/page/view.php?id=1356643 "Project Problem Description")
 --- | --- | ---  
@@ -12,7 +12,7 @@ UML
 7 | Edit expense item | 4.5, 4.6, 5.1
 8 | Delete expense item | 4.7
 9 | Return/deny claim | 8.7
-10 | Add a picture of receipt | 6.1
+10 | [Add a picture of receipt](Use-Case-10:-Add-Receipt-to-Expense-Item) | 6.1
 11 | Change picture of receipt | 6.2
 12 | Delete picture of receipt | 6.3
 13 | Add and remove tags | 3.1, 3.2
@@ -27,8 +27,10 @@ Parash: 7 8 9
 Sean: 10 11 12  
 Peter: 13 14 15  
 
-| **Use Case 10** |   **Add Receipt to Expense Item**  ||
-| ------------|:---------------:|:-------------|
+####*Use Case 10:* Add Receipt to Expense Item
+
+ | | | 
+| ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant adds Receipt to Expense Item| |
 |*Trigger* | Claimant Presses 'Add Receipt' Button||
