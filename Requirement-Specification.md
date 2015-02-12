@@ -12,7 +12,7 @@ Overview
 7 | Edit expense item | 4.5, 4.6, 5.1
 8 | Delete expense item | 4.7
 9 | Return/deny claim | 8.7
-10 | [Add a picture of receipt](./#use-case-10-add-receipt-to-expense-item) | 6.1
+10 | [Add a picture of receipt](./Requirement-Specification/#use-case-10-add-receipt-to-expense-item) | 6.1
 11 | Change picture of receipt | 6.2
 12 | Delete picture of receipt | 6.3
 13 | Add and remove tags | 3.1, 3.2
