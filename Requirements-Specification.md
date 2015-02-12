@@ -24,7 +24,7 @@ Overview
 
 **Who's doing each case:**  
 Randy: 1 2 3  
-Jesse: 4 5 6 16  
+Jesse: 4 5 6 17  
 Parash: 7 8 9  
 Sean: 10 11 12  
 Peter: 13 14 15 16 
