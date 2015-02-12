@@ -1,4 +1,4 @@
-
+Note to Jesse: These are my user stories -Parash
 
 | **Use Case 7** |   **Edit Expense Item**  ||
 | ------------|:---------------:|:-------------|
