@@ -23,3 +23,4 @@ Information Sources
 
 Useful Links:  
 [Gantt Chart maker](https://teamgantt.com)
+[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
