@@ -1,7 +1,5 @@
 Part 2
 
-![Our Gantt Chart](http://imgur.com/00ztRlk)
-
 Link: http://imgur.com/00ztRlk
 
 As one can see, we will not have full web functionality for the fourth stepping stone. 
