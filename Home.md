@@ -1,4 +1,4 @@
-Welcome to the TrackerExpress wiki! ![alt text](https://github.com/CMPUT301W15T05/TrackerExpress/blob/master/TrackerExpress/res/drawable-xhdpi/ic_launcher.png "Choo Choo!")
+Group Five Tracker Express Wiki! ![alt text](https://github.com/CMPUT301W15T05/TrackerExpress/blob/master/TrackerExpress/res/drawable-xhdpi/ic_launcher.png "Choo Choo!")
 ---
 
 Roles:
