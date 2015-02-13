@@ -19,7 +19,7 @@ Overview
 14 | [Search by tag][use case 14] | 3.2, 3.3
 15 | [Rename tag][use case 15] | 3.2
 16 | [Delete tag][use case 16] | 3.2
-17 | Approve claim | 8.1 - 8.6, 8.8
+17 | [Approve claim][use case 17] | 8.1 - 8.6, 8.8
  | Unassigned user stories | 1.6, 4.8, 6.4, 9.1
 
 **Who's doing each case:**  
