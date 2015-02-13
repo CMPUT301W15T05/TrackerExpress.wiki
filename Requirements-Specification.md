@@ -35,6 +35,8 @@ Use Cases
 ####*Use Case 1:* Create Claim
 [use case 1]: #use-case-1-creat-claim
 
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
+
  | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
@@ -53,6 +55,8 @@ Use Cases
 
 ####*Use Case 2:* Edit Claim
 [use case 2]: #use-case-2-edit-claim
+
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 
  | | | 
 | ------------|:---------------|:-------------|
