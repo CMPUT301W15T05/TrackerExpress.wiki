@@ -33,7 +33,7 @@ Use Cases
 ---
 
 ####*Use Case 1:* Create Claim
-[use case 1]: #use-case-1-creat claim
+[use case 1]: #use-case-1-creat-claim
 
  | | | 
 | ------------|:---------------|:-------------|
