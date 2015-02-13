@@ -93,6 +93,29 @@ Use Cases
 |1.1| Return to step 1 | |
 |7| System opens up screen with list of Claims, with claim list updated | |
 
+####*Use Case 4:* Edit Returned Claim
+[use case 4]: #use-case-4-edit-returned-claim
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant edits a returned expense claim| |
+|*Trigger* | Claimant Presses 'Edit claim' Option||
+|*Precondition*| Claim has been returned ||
+|*Postcondition*| Claim is changed and ready to be resubmitted ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays list of Claims| |
+|2| | Claimant clicks a returned Claim that they wish to edit|
+|3| 
+|3| System displays a drop down menu containing 'Edit' and 'Delete' button| |
+|4| | Claimant presses the 'Edit' button|
+|5| System opens up pop up screen with claim details already in editable fields along with a 'Save' and 'Cancel' button | |
+|6| System 
+|6| | Claimant edits fields to their desire and presses 'Save' button |
+|Exception 1| Claimant presses 'Cancel' button | |
+|1.1| Return to step 1 | |
+|7| System opens up screen with list of claims, with claim updated by the order of date of travel| |
+
 ####*Use Case 7:* Edit Expense Item
 [use case 7]: #use-case-7-edit-expense-item
 
