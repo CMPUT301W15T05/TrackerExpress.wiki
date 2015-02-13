@@ -1,4 +1,4 @@
-Group Five Tracker Express Wiki ![alt text]
+Group Five Tracker Express Wiki [!alt text]
 ---
 
 Roles:
