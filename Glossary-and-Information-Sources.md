@@ -24,6 +24,13 @@ User that reviews travel claims submitted to them by a claimant, and can send th
 
 **NOTE:** Everyone can be both Approver and Claimant
 
+#####_Status_  
+The state that a claim is in. Possible statuses:
+* In Progress: Initial state. Claim can be edited.
+* Submitted: Claimant has sent the claim off for approval, and is visible to approvers. Cannot be edited.
+* Returned: If an approver rejects a submitted claim, it becomes returned. Can be edited.
+* Approved: An approver has accepted a submitted claim. Cannot be edited.
+
 Information Sources
 ---
 
