@@ -6,9 +6,9 @@ Overview
 1 | [Create claim][use case 1] | 1.1, 1.2
 2 | [Edit claim][use case 2] | 1.3, 1.4, 2.1, 2.2
 3 | [Delete claim][use case 3] | 1.5
-4 | Edit approved claim | 7.3 - 7.5
-5 | Submit claim | 7.1, 7.2
-6 | Add expense item | 4.1 - 4.4
+4 | [Edit approved claim][use case 4] | 7.3 - 7.5
+5 | [Submit claim][use case 5] | 7.1, 7.2
+6 | [Add expense item][use case 6] | 4.1 - 4.4
 7 | [Edit expense item][use case 7] | 4.5, 4.6, 5.1
 8 | [Delete expense item][use case 8] | 4.7
 9 | [Return/deny claim][use case 9] | 8.7
@@ -67,9 +67,11 @@ Use Cases
 |3| System displays a drop down menu containing 'Edit' and 'Delete' button| |
 |4| | Claimant presses the 'Edit' button|
 |5| System opens up pop up screen with claim details already in editable fields along with a 'Save' and 'Cancel' button | |
+|Exception 1| Claim status is either *Submitted* or *Approved*
+|1.1| Only the tags for the claim can be edited; the other fields are grayed out and cannot be edited
 |6| | Claimant edits fields to their desire and presses 'Save' button |
-|Exception 1| Claimant presses 'Cancel' button | |
-|1.1| Return to step 1 | |
+|Exception 2| Claimant presses 'Cancel' button | |
+|2.1| Return to step 1 | |
 |7| System opens up screen with list of claims, with claim updated by the order of date of travel| |
 
 ####*Use Case 3:* Delete claim
@@ -100,21 +102,69 @@ Use Cases
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant edits a returned expense claim| |
-|*Trigger* | Claimant Presses 'Edit claim' Option||
+|*Trigger* | Claimant Presses *Edit claim* Option||
 |*Precondition*| Claim has been returned ||
 |*Postcondition*| Claim is changed and ready to be resubmitted ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
 |1|System displays list of Claims| |
-|2| | Claimant clicks a returned Claim that they wish to edit|
-|3| 
-|3| System displays a drop down menu containing 'Edit' and 'Delete' button| |
-|4| | Claimant presses the 'Edit' button|
-|5| System opens up pop up screen with claim details already in editable fields along with a 'Save' and 'Cancel' button | |
-|6| System 
-|6| | Claimant edits fields to their desire and presses 'Save' button |
+|2| | Claimant long clicks the returned Claim that they wish to edit|
+|3| System displays a drop down menu containing *Edit* and *Delete* buttons| |
+|4| | Claimant presses the *Edit* button|
+|5| System opens up screen with claim details already in editable fields along with a *Save*, *Cancel*, and *View Comments* button | |
+|6| | Claimant presses *View Comments* button | 
+|7| System displays the comments left by the approver and the approver's name along with a 'Done' button | |
+|8| | Claimant presses 'Done'
+|9| System goes back to claim detail screen | |
+|10| | Claimant changes necessary fields and presses *Save* button | 
 |Exception 1| Claimant presses 'Cancel' button | |
 |1.1| Return to step 1 | |
-|7| System opens up screen with list of claims, with claim updated by the order of date of travel| |
+|11| System goes back to list of claims screen, with edited claim updated | |
+
+####*Use Case 5:* Submit Claim
+[use case 5]: #use-case-5-submit-claim
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant submits an expense claim| |
+|*Trigger* | Claimant Presses *Submit Claim* Option||
+|*Precondition*| Claim to be submitted is complete||
+|*Postcondition*| Claim is submitted ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays list of Claims| |
+|2| | Claimant clicks the Claim that they wish to submit|
+|3| System lays out list of expense claims | |
+|4| | Claimant selects *View Details* tab |
+|5| System switched to details tab showing the claim information | |
+|6| | Claimant presses *Submit Claim* button |
+|7| Systems asks claimant to confirm that they want to submit | | 
+|Exception 1| Claim has missing fields or incomplete expenses | |
+|1.1| Systems asks claimant to confirm that they want to submit, also warning them that the claim is incomplete
+|8| | Claimant presses *Submit* |
+|Exception 2| Claimant presses *Cancel* | |
+|2.1| System returns to the claim's details tab | |
+|9| System returns to the claim's details tab, and status of the claim is seen as submitted. The claim is sent to Approvers to be approved
+
+####*Use Case 6:* Add Expense Item
+[use case 6]: #use-case-6-add-expense-item
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant adds an existing expense item to a claim| |
+|*Trigger* | Claimant Presses *Add Expense* Option||
+|*Precondition*| Claim to add expense to exists ||
+|*Postcondition*| Expense item added to claim ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays list of claims| |
+|2| | Claimant selects claim that they wish to add expense to |
+|3| System lays out list of expenses for claim | |
+|4| | Claimant presses *Add Expense* button |
+|5| System opens up screen with editable fields along with a 'Save' and 'Cancel' button | |
+|6| | Claimant adds information to fields and presses 'Save' button |
+|Exception 1| Claimant presses 'Cancel' button | |
+|1.1| Return to step 3 | |
+|7| System returns to list of expenses for claim, with the new claim added | |
 
 ####*Use Case 7:* Edit Expense Item
 [use case 7]: #use-case-7-edit-expense-item
@@ -171,7 +221,7 @@ Use Cases
 | *Goal*| Approver returns a claim| |
 |*Trigger* | Approver presses the 'Return Claim' button ||
 |*Precondition*| A Claimant has sent Approver a Claim ||
-|*Postcondition*| Expense item is deleted ||
+|*Postcondition*| Claim is marked as returned ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Approver)*|
 |1| System displays list of Submitted Claims| |
 |2| | Approver clicks claim they wish to view |
@@ -183,7 +233,7 @@ Use Cases
 |1.3| Go to step 5 | |
 |1.4| |Approver selects 'No' |
 |1.5| Go to step 3 | |
-|5| System returns to list of Submitted Claims with recently returned claim missing | |
+|5| System returns to list of Submitted Claims with recently returned claim marked as returned, so it cannot be sent to claimant again. The claim is sent to the claimant | |
 
 ####*Use Case 10:* Add Receipt to Expense Item
 [use case 10]: #use-case-10-add-receipt-to-expense-item
@@ -314,7 +364,6 @@ Test Case 11.1
 |1.1| System closes window without renaming tag||
 
 
-
 ####*Use Case 16:* Delete Tag
 [use case 16]: #use-case-16-delete-tag
 
@@ -330,3 +379,27 @@ Test Case 11.1
 |2| | Claimant presses that button|
 |3| Window closes||
 |4| Tag is gone||
+
+
+####*Use Case 17:* Approve Claim
+[use case 17]: #use-case-17-approve-claim
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Approver| |
+| *Goal*| Approver approves a claim| |
+|*Trigger* | Approver presses the 'Approve Claim' button ||
+|*Precondition*| A Claimant has sent Approver a Claim ||
+|*Postcondition*| Claim is marked as approved ||
+|*Basic Flow*| *System Responsibility* | *User Intention (Approver)*|
+|1| System displays list of Submitted Claims| |
+|2| | Approver clicks claim they wish to view |
+|3| System shows screen with the claim's details, a comment box, a 'Return Claim' button and a 'Approve Claim' button | |
+|4| | Approver reads over claim and its expenses, then places comments in the comment box, and then presses the 'Approve Claim' button |
+|Exception 1| Approver does not fill in comment box | |
+|1.1| System asks if approver is sure they want leave the comment box blank and displays 'Yes' and 'No' buttons ||
+|1.2| |Approver selects 'Yes' |
+|1.3| Go to step 5 | |
+|1.4| |Approver selects 'No' |
+|1.5| Go to step 3 | |
+|5| System returns to list of Submitted Claims with recently approved claim marked as approved, so it will not be re-sent to claimant. Claim is sent to claimant | |
