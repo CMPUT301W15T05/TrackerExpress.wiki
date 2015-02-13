@@ -81,6 +81,8 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 ####*Use Case 3:* Delete claim
 [use case 3]: #use-case-3-delete-claim
 
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
+
  | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant||
@@ -152,6 +154,8 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 ####*Use Case 6:* Add Expense Item
 [use case 6]: #use-case-6-add-expense-item
 
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ExpenseTest
+
  | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
@@ -172,6 +176,8 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 
 ####*Use Case 7:* Edit Expense Item
 [use case 7]: #use-case-7-edit-expense-item
+
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ExpenseTest
 
  | | | 
 | ------------|:---------------|:-------------|
@@ -195,6 +201,8 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 
 ####*Use Case 8:* Delete Expense Item
 [use case 8]: #use-case-8-delete-expense-item
+
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ExpenseTest
 
  | | | 
 | ------------|:---------------|:-------------|
@@ -242,6 +250,8 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 ####*Use Case 10:* Add Receipt to Expense Item
 [use case 10]: #use-case-10-add-receipt-to-expense-item
 
+JUnit Test: TrackerExpress/TrackerExpressReceiptTests/src/ReceiptTest
+
  | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
@@ -265,6 +275,8 @@ Test Cases: 10.1
 
 ####*Use Case 11:* Change Receipt in Expense Item
 [use case 11]: #use-case-11-change-receipt-in-expense-item
+
+JUnit Test: TrackerExpress/TrackerExpressReceiptTests/src/ReceiptTest
 
  | | | 
 | ------------|:---------------|:-------------|
@@ -290,6 +302,8 @@ Test Case 11.1
 ####*Use Case 12:* Delete Receipt from Expense Item
 [use case 12]: #use-case-12-delete-receipt-from-expense-item
 
+JUnit Test: TrackerExpress/TrackerExpressReceiptTests/src/ReceiptTest
+
  | | |
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
@@ -310,6 +324,8 @@ Test Case 11.1
 
 ####*Use Case 13:* Create Tag
 [use case 13]: #use-case-13-create-tag
+
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 
  | | |
 | ------------|:---------------|:-------------|
@@ -332,6 +348,8 @@ Test Case 11.1
 ####*Use Case 14:* Search by tag
 [use case 14]: #use-case-14-search-by-tag
 
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
+
  | | |
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
@@ -348,6 +366,8 @@ Test Case 11.1
 
 ####*Use Case 15:* Rename Tag
 [use case 15]: #use-case-15-rename-tag
+
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 
  | | |
 | ------------|:---------------|:-------------|
@@ -370,6 +390,8 @@ Test Case 11.1
 
 ####*Use Case 16:* Delete Tag
 [use case 16]: #use-case-16-delete-tag
+
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 
  | | |
 | ------------|:---------------|:-------------|
