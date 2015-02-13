@@ -1,6 +1,6 @@
-![](http://i.imgur.com/00ztRlk.png?1)
+![](http://i.imgur.com/Q02TB5e.png)
 
-Link: http://imgur.com/00ztRlk
+Link: http://imgur.com/Q02TB5e
 
 As one can see, we will not have full web functionality for the fourth stepping stone. 
 
