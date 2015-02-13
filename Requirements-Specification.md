@@ -3,7 +3,7 @@ Overview
 
  | Use Case | [User Stories](https://eclass.srv.ualberta.ca/mod/page/view.php?id=1356643 "Project Problem Description")
 --- | --- | ---  
-1 | Create claim | 1.1, 1.2
+1 | [Create claim][use case 1] | 1.1, 1.2
 2 | [Edit claim][use case 2] | 1.3, 1.4, 2.1, 2.2
 3 | [Delete claim][use case 3] | 1.5
 4 | Edit approved claim | 7.3 - 7.5
@@ -31,6 +31,25 @@ Peter: 13 14 15 16
 
 Use Cases
 ---
+
+####*Use Case 1:* Create Claim
+[use case 1]: #use-case-1-creat claim
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant creates a new claim| |
+|*Trigger* | Claimant Presses 'Create Claim' Option||
+|*Precondition*| Claimant must be logged into his/her account||
+|*Postcondition*| New claim is added into claim list ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays list of Claims| |
+|2| | Claimant clicks 'Create Claim' Option|
+|3| System opens up new claim activity with edittexts, each edittext has hints on what to put in it| |
+|4| | Claimant enters the claim information and press 'save' option|
+|Exception 1| Claimant presses 'back' button on the phone| |
+|1.1| Return to step 1 | |
+|5| System opens up view claim activity screen with list view of expenses of the respective claim| |
 
 ####*Use Case 2:* Edit Claim
 [use case 2]: #use-case-2-edit-claim
