@@ -12,7 +12,7 @@ Overview
 7 | [Edit expense item][use case 7] | 4.5, 4.6, 5.1
 8 | [Delete expense item][use case 8] | 4.7
 9 | [Return/deny claim][use case 9] | 8.7
-10 | [Add a picture of receipt][use case 10] | 6.1
+10 | [Add a picture of receipt][use case 10] | 6.117
 11 | [Change picture of receipt][use case 11] | 6.2
 12 | [Delete picture of receipt][use case 12] | 6.3
 13 | [Create tag][use case 13] | 3.1
@@ -252,7 +252,7 @@ JUnit Test:
 ####*Use Case 10:* Add Receipt to Expense Item
 [use case 10]: #use-case-10-add-receipt-to-expense-item
 
-JUnit Test: TrackerExpress/TrackerExpressReceiptTests/src/ReceiptTest
+JUnit Test: TrackerExpress/TrackerExpressTest/src/ReceiptTest
 
  | | | 
 | ------------|:---------------|:-------------|
@@ -278,7 +278,7 @@ Test Cases: 10.1
 ####*Use Case 11:* Change Receipt in Expense Item
 [use case 11]: #use-case-11-change-receipt-in-expense-item
 
-JUnit Test: TrackerExpress/TrackerExpressReceiptTests/src/ReceiptTest
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ReceiptTest
 
  | | | 
 | ------------|:---------------|:-------------|
@@ -304,7 +304,7 @@ Test Case 11.1
 ####*Use Case 12:* Delete Receipt from Expense Item
 [use case 12]: #use-case-12-delete-receipt-from-expense-item
 
-JUnit Test: TrackerExpress/TrackerExpressReceiptTests/src/ReceiptTest
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ReceiptTest
 
  | | |
 | ------------|:---------------|:-------------|
