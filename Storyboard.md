@@ -12,3 +12,5 @@ Note: 'Type' hand means a keyboard will appear and user must type input (keyboar
 ![](https://40.media.tumblr.com/0c5230994102bba3e587b7308cc09a8b/tumblr_njqsxgbhuE1s4ylqgo9_1280.png)
 ![](https://40.media.tumblr.com/fce0ec1fbc87327cfc0613099fd7268e/tumblr_njqsxgbhuE1s4ylqgo10_1280.png)
 ![](https://36.media.tumblr.com/6ec296e327c476200d9e72eb491d1e42/tumblr_njqt3agB9w1s4ylqgo1_400.png)
+
+Creating an expense item is very similar to creating an expense claim. (See mockups) 
