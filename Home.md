@@ -13,5 +13,7 @@ http://imgur.com/qmaOErW,zgrOEGd#1
 
 
 Roles:
+
 Sean, Peter, Jesse, Randy, Parash - JUnit Tests and User Stories 
+
 Rishi - Create mockup and draw a user story  
