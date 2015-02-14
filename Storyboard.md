@@ -1,7 +1,7 @@
 Story board. Creating a claim. 
-Note: 'Type' hand means a keyboard will appear and user must type input (keyboard isn't always shown for simplicity).  'Touch' is just a button press. 
+Note: 'Type' hand means a keyboard will appear and user must type input (keyboard isn't always shown for simplicity).  'Touch' is just a button press. The order of the hands goes top to bottom. 
 
-![](https://41.media.tumblr.com/9bc512b070987bb20acdfed22047b577/tumblr_njqsxgbhuE1s4ylqgo1_1280.png)
+![](https://40.media.tumblr.com/2f642f05b77c286fbebdb267d0271a71/tumblr_njqsxgbhuE1s4ylqgo1_r1_540.png)
 ![](https://36.media.tumblr.com/0cb018f8533c824c8dd747efa8735dd8/tumblr_njqsxgbhuE1s4ylqgo2_1280.png)
 ![](https://41.media.tumblr.com/70d5e4c9809f793544aaca95fc9225d2/tumblr_njqsxgbhuE1s4ylqgo3_1280.png)
 ![](https://40.media.tumblr.com/e8be53eb65948afdaecb8f33932ea931/tumblr_njqsxgbhuE1s4ylqgo4_1280.png)
