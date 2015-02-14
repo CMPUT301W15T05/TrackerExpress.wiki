@@ -177,7 +177,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ExpenseTest
 ####*Use Case 7:* Edit Expense Item
 [use case 7]: #use-case-7-edit-expense-item
 
-JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ExpenseTest
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ViewClaimActivityTest
 
  | | | 
 | ------------|:---------------|:-------------|
@@ -228,6 +228,8 @@ JUnit Test:
 
 ####*Use Case 9:* Return Claim
 [use case 9]: #use-case-9-return-claim
+
+JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 
  | | | 
 | ------------|:---------------|:-------------|
