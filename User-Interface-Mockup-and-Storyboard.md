@@ -1,3 +1,5 @@
+All UI screens that we thought of: 
+
 ![](https://40.media.tumblr.com/81a7927313cb4ace02afa0c88f64700f/tumblr_njqrqnZtR71s4ylqgo10_500.jpg)
 ![](https://41.media.tumblr.com/696f3cde0d96d4763b75224647f3cab6/tumblr_njqrqnZtR71s4ylqgo2_500.png)
 ![](https://41.media.tumblr.com/26d78a2c1a9063802971bf2e6804111b/tumblr_njqrqnZtR71s4ylqgo1_500.png)
