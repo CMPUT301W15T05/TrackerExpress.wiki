@@ -38,3 +38,7 @@ Useful Links:
 [Gantt Chart maker](https://teamgantt.com)  
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
 [Horizontally Scrollable items in Vertical ListView](http://stackoverflow.com/questions/4851896/android-how-can-i-make-horizontally-scrollable-items-in-a-vertical-listview)  
+
+Related/Competitive Products:  
+[Concur - Travel, Receipts, Expense Reports](https://itunes.apple.com/ca/app/concur-travel-receipts-expense/id335023774?mt=8) (iOS)  
+[10 recommended smartphone expense apps](http://www.computerworld.com/article/2492648/mobile-apps/10-smartphone-apps-that-can-help-track-your-expenses.html)
