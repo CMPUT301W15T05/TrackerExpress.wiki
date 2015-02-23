@@ -1,7 +1,7 @@
 All UI screens that we thought of: 
 
-[[https://raw.githubusercontent.com/CMPUT301W15T05/TrackerExpress/master/User%20Interface%20Mockup/1.%20Login.png | height = 600px]]
-[[https://raw.githubusercontent.com/CMPUT301W15T05/TrackerExpress/master/User%20Interface%20Mockup/2.%20Create%20Account.png | height = 600px]]
+[[https://raw.githubusercontent.com/CMPUT301W15T05/TrackerExpress/master/User%20Interface%20Mockup/1.%20Login.png | height = 580px]]
+[[https://raw.githubusercontent.com/CMPUT301W15T05/TrackerExpress/master/User%20Interface%20Mockup/2.%20Create%20Account.png | height = 580px]]
 ![](https://raw.githubusercontent.com/CMPUT301W15T05/TrackerExpress/master/User%20Interface%20Mockup/3.%20Claims%20List.png)
 ![](https://raw.githubusercontent.com/CMPUT301W15T05/TrackerExpress/master/User%20Interface%20Mockup/4.%20Tags%20List.png)
 ![](https://raw.githubusercontent.com/CMPUT301W15T05/TrackerExpress/master/User%20Interface%20Mockup/5.%20Recieved%20Claims.png)
