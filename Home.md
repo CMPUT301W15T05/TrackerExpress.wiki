@@ -1,6 +1,8 @@
 Group Five Tracker Express Wiki
 ---
 
+**NOTICE**: Currently I'm moving user stories around in the wiki -Jesse
+
 Classes:
 * Claim
 * Expense
