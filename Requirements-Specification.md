@@ -124,7 +124,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |7| System goes back to list of claims screen, with edited claim updated | |
 
 ####*Use Case 4x:* View Comments and Approver Name on Approved/Returned Claim
-[use case 4x]: #use-case-4x-view-comments-and-approver-name-on-approved/returned-claim
+[use case 4x]: #use-case-4x-view-comments-and-approver-name-on-approvedreturned-claim
 
  | | | 
 | ------------|:---------------|:-------------|
@@ -151,23 +151,42 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant submits an expense claim| |
-|*Trigger* | Claimant Presses *Submit Claim* Option||
-|*Precondition*| Claim to be submitted is complete||
+|*Trigger* | Claimant presses *Submit* option||
+|*Precondition*| Claim to be submitted has a status of In Progress or Returned ||
 |*Postcondition*| Claim is submitted ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
-|1|System displays list of Claims| |
-|2| | Claimant clicks the Claim that they wish to submit|
-|3| System lays out list of expense claims | |
-|4| | Claimant selects *View Details* tab |
-|5| System switched to details tab showing the claim information | |
-|6| | Claimant presses *Submit Claim* button |
-|7| Systems asks claimant to confirm that they want to submit | | 
+|1|System displays list of claims| |
+|2| | Claimant long-clicks the claim that they wish to submit |
+|3| System displays a drop down menu containing *Edit*, *Delete*, and *Submit* buttons | |
+|4| | Claimant presses *Submit* button |
+|5| System asks claimant to confirm that they want to submit, displaying *Cancel* and *Submit* options | | 
 |Exception 1| Claim has missing fields or incomplete expenses | |
-|1.1| Systems asks claimant to confirm that they want to submit, also warning them that the claim is incomplete | |
-|8| | Claimant presses *Submit* |
+|1.1| System asks claimant to confirm that they want to submit, also warning them that the claim is incomplete | |
+|6| | Claimant presses *Submit* |
 |Exception 2| Claimant presses *Cancel* | |
 |2.1| System returns to the claim's details tab | |
-|9| System returns to the claim's details tab, and status of the claim is seen as submitted. The claim is sent to Approvers to be approved
+|7| System returns to the claim's details tab, and status of the claim is seen as submitted. The claim is sent to the approvers to be approved
+
+####*Use Case 5x:* Flag Claim as Incomplete
+[use case 5x]: #use-case-5x-flag-claim-as-incomplete
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant flags an expense claim as incomplete | |
+|*Trigger* | Claimant presses *Flag Incomplete* option ||
+|*Precondition*| Claim has already been created ||
+|*Postcondition*| Claim is flagged as incomplete ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1| System displays list of claims| |
+|2| | Claimant long-clicks the claim that they wish to flag |
+|3| System displays a drop down menu containing *Edit*, *Delete*, and *Submit* buttons | |
+|4| | Claimant presses *Edit* button |
+|5| System displays the claim details with details in editable fields | | 
+|6| | Claimant checks the *Flag Incomplete* option, then *Save* |
+|Exception 1| Claimant presses *Cancel* option | |
+|1.1| System returns to the list of claims screen | |
+|7| System returns to the list of claims screen, with an icon indicating the claim was flagged | |
 
 ####*Use Case 6:* Add Expense Item
 [use case 6]: #use-case-6-add-expense-item
