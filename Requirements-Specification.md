@@ -6,7 +6,8 @@ Overview
 1 | [Create claim][use case 1] | 1.1, 1.2
 2 | [Edit claim][use case 2] | 1.3, 1.4, 2.1, 2.2
 3 | [Delete claim][use case 3] | 1.5
-4 | [Edit approved claim][use case 4] | 7.3 - 7.5
+4 | [Edit returned claim][use case 4] | 7.3
+4x | [View comments and approver name on approved/returned claim][use case 4x] | 7.4, 7.5
 5 | [Submit claim][use case 5] | 7.1, 7.2
 6 | [Add expense item][use case 6] | 4.1 - 4.4
 7 | [Edit expense item][use case 7] | 4.5, 4.6, 5.1
@@ -108,7 +109,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant edits a returned expense claim| |
-|*Trigger* | Claimant Presses *Edit claim* Option||
+|*Trigger* | Claimant Presses *Edit* Option||
 |*Precondition*| Claim has been returned ||
 |*Postcondition*| Claim is changed and ready to be resubmitted ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
@@ -117,14 +118,31 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |3| System displays a drop down menu containing *Edit* and *Delete* buttons| |
 |4| | Claimant presses the *Edit* button|
 |5| System opens up screen with claim details already in editable fields along with a *Save*, *Cancel*, and *View Comments* button | |
-|6| | Claimant presses *View Comments* button | 
-|7| System displays the comments left by the approver and the approver's name along with a 'Done' button | |
-|8| | Claimant presses 'Done'
-|9| System goes back to claim detail screen | |
-|10| | Claimant changes necessary fields and presses *Save* button | 
+|6| | Claimant changes necessary fields and presses *Save* button | 
 |Exception 1| Claimant presses 'Cancel' button | |
 |1.1| Return to step 1 | |
-|11| System goes back to list of claims screen, with edited claim updated | |
+|7| System goes back to list of claims screen, with edited claim updated | |
+
+####*Use Case 4x:* View Comments and Approver Name on Approved/Returned Claim
+[use case 4x]: #use-case-4x-view-comments-and-approver-name-on-approved/returned-claim
+
+ | | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors* | Claimant | |
+| *Goal* | Claimant views the comments and approver name left on a returned or approved claim | |
+| *Trigger* | Claimant Presses *View Comments* Option ||
+| *Precondition* | Claim has been returned or approved ||
+| *Postcondition* | Claimant knows who returned/approved their claim and why ||
+| *Basic Flow* | *System Responsibility* | *User Intention (Claimant)* |
+|1| System displays list of Claims | |
+|2| | Claimant clicks the returned or approved claim that they wish to know about |
+|3| System displays details of the claim | |
+|4| | Claimant presses the *View Comments* button | 
+|Exception 1| Claim has status of approved | |
+|1.1| Claim will not show the *Edit* option
+|5| System displays the comments left by the approver and the approver's name along with a *Done* button | |
+|6| | Claimant presses *Done* |
+|7| System goes back to claim detail screen | |
 
 ####*Use Case 5:* Submit Claim
 [use case 5]: #use-case-5-submit-claim
@@ -145,7 +163,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |6| | Claimant presses *Submit Claim* button |
 |7| Systems asks claimant to confirm that they want to submit | | 
 |Exception 1| Claim has missing fields or incomplete expenses | |
-|1.1| Systems asks claimant to confirm that they want to submit, also warning them that the claim is incomplete
+|1.1| Systems asks claimant to confirm that they want to submit, also warning them that the claim is incomplete | |
 |8| | Claimant presses *Submit* |
 |Exception 2| Claimant presses *Cancel* | |
 |2.1| System returns to the claim's details tab | |
