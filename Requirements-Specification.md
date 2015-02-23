@@ -9,7 +9,8 @@ Overview
 4 | [Edit returned claim][use case 4] | 7.3
 4x | [View comments and approver name on approved/returned claim][use case 4x] | 7.4, 7.5
 5 | [Submit claim][use case 5] | 7.1, 7.2
-6 | [Add expense item][use case 6] | 4.1 - 4.4
+5x | [Flag claim as incomplete][use case 5x] | 4.4
+6 | [Add expense item][use case 6] | 4.1 - 4.3
 7 | [Edit expense item][use case 7] | 4.5, 4.6, 5.1
 8 | [Delete expense item][use case 8] | 4.7
 9 | [Return/deny claim][use case 9] | 8.7
