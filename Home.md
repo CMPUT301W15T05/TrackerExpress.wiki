@@ -17,7 +17,7 @@ http://imgur.com/qmaOErW,zgrOEGd#1
 Roles: (Write the model and the test; take inspiration from old JUnit tests)
 * Parash: ExpenseList and ClaimList
 * Peter: Tag and TagList
-* Rishi: Forgot
-* Randy: Forgot
+* Rishi: Expense
+* Randy: Claim
 * Sean: User and Receipt
 * Jesse: Something
