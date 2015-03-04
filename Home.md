@@ -14,10 +14,10 @@ uml,activity pics: http://imgur.com/qmaOErW,zgrOEGd#0
 http://imgur.com/qmaOErW,zgrOEGd#1
 
 
-Roles: (Write the model and the test; take inspiration from old JUnit tests)
-* Parash: ExpenseList and ClaimList
-* Peter: Tag and TagList
-* Rishi: Expense
-* Randy: Claim
-* Sean: User and Receipt
-* Jesse: Something
+Roles:
+* Parash: MainActivity, controllers
+* Peter: Controllers, Filemanager, tagsTab
+* Rishi: EditExpenseActivity, new logo
+* Randy: Controllers
+* Sean: Controllers
+* Jesse: LoginActivity, CreateAccountActivity, ViewClaimActivity
