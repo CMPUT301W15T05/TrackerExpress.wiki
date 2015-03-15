@@ -21,3 +21,12 @@ Roles:
 * Randy: Controllers
 * Sean: Controllers
 * Jesse: LoginActivity, CreateAccountActivity, ViewClaimActivity
+
+TODO:
+
+MainActivity:
+
+* TagList Tab: Update ListView when adding 
+* TagList Tab: Stop same named tags from being entered
+* ClaimList Tab: Stop same named claims from being entered
+* ClaimList Tab: Filter ClaimList based on Tags that are selected() [ Get tags from TagController and compare them to the Claim's ArrayList<Tag> ]
