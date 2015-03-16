@@ -36,7 +36,6 @@ Tests to Do:
 * Create a full claim filling in all the fields (From MainActivity would be convinient [requires intent]) [Covers a lot of use cases]
 * Create a full expense filling in all the fields (From ViewClaim would be convinient [requires intent]) [Covers a lot of use cases]
 * Add claims and look at list (perhaps w/ controller)
-* Claim Controller Test ( similar to TagController )
 * Incompleteness indicators of Claim
 * Incompleteness indicators of Expense
 * Test Login (i.e. Can it be done?)
