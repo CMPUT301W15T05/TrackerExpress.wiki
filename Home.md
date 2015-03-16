@@ -30,3 +30,14 @@ MainActivity:
 * TagList Tab: Stop same named tags from being entered
 * ClaimList Tab: Stop same named claims from being entered
 * ClaimList Tab: Filter ClaimList based on Tags that are selected() [ Get tags from TagController and compare them to the Claim's ArrayList<Tag> ]
+
+
+Tests to Do:
+* Create a full claim filling in all the fields (From MainActivity would be convinient [requires intent]) [Covers a lot of use cases]
+* Create a full claim filling in all the fields (From ViewClaim would be convinient [requires intent]) [Covers a lot of use cases]
+* Add claims and look at list (perhaps w/ controller)
+* Claim Controller Test ( similar to TagController )
+* Incompleteness indicators of Claim
+* Incompleteness indicators of Expense
+* Test Login (i.e. Can it be done?)
+* Test Create Account (i.e. Can it be done?)
