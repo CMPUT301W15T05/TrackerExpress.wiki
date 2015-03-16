@@ -1,1 +1,1 @@
-![Our email](http://i.imgur.com/5cvx6I4.png?1)
+![Our email](http://i.imgur.com/Pqcq4ts.png?1)
