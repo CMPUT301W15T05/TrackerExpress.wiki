@@ -1,1 +1,1 @@
-[Our UML](http://i.imgur.com/Ns3yE6T.png?1)
+![Our UML](http://i.imgur.com/Ns3yE6T.png?1)
