@@ -1,4 +1,16 @@
-`import java.text.SimpleDateFormat;
+This Code brings up a popup date picker dialog when the edit text is clicked and sets the EditText as the result
+//MainActivity
+```
+private EditText expFromEdit;
+private DatePickerDialog dateEdit;
+expFromEdit = (EditText) findViewById(R.id.expFromEdit);
+dateEdit = DateHandler.datePickerInit(this, dateEdit, expFromEdit);
+DateHandler.editTextOnClickInit(dateEdit, expFromEdit);
+```
+
+```
+// DateHandler
+import java.text.SimpleDateFormat;
 import java.util.Calendar;
 
 import android.app.DatePickerDialog;
@@ -43,4 +55,4 @@ public class DateHandler extends NewExpense {
 			}
 		});
 	}
-}`
+}```
