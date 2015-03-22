@@ -1,6 +1,6 @@
 This Code brings up a popup date picker dialog when the edit text is clicked and sets the EditText as the result
-//MainActivity
 ```
+//MainActivity
 private EditText expFromEdit;
 private DatePickerDialog dateEdit;
 expFromEdit = (EditText) findViewById(R.id.expFromEdit);
@@ -55,4 +55,5 @@ public class DateHandler extends NewExpense {
 			}
 		});
 	}
-}```
+}
+```
