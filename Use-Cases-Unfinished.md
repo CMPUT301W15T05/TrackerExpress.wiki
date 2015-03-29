@@ -6,12 +6,6 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 US01.05.01
 As a claimant, I want to delete an expense claim while changes are allowed.
 
-US02.01.01
-As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.
-
-US03.03.01
-As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags.
-
 Expense Items Listing
 
 US04.01.01
@@ -78,3 +72,14 @@ Expense Claims / Offline
 
 US09.01.01
 As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.
+
+Geolocation
+
+US10.01.01 added 2015-03-23
+As a claimant, I want to set my home geolocation.
+
+US10.02.01 added 2015-03-23
+As a claimant, I want to specify a geolocation assisted by my mobile device (e.g., GPS) or manually using a map.
+
+US10.03.01 added 2015-03-23
+As a claimant, I want to view any set or attached geolocation using a map.
