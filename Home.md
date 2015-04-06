@@ -88,6 +88,7 @@ US10.03.01 added 2015-03-23
 As a claimant, I want to view any set or attached geolocation using a map.
 
 *Other Possible TODOs:*
+
 *Ensure Startdate before Enddate
 *Get rid of checkbox for edit claim tags
 
