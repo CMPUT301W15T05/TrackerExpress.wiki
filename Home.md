@@ -87,8 +87,6 @@ As a claimant, I want to set my home geolocation.
 US10.03.01 added 2015-03-23
 As a claimant, I want to view any set or attached geolocation using a map.
 
-
-
 Tests to Do:
 * Create a full claim filling in all the fields (From MainActivity would be convinient [requires intent]) [Covers a lot of use cases]
 * Create a full expense filling in all the fields (From ViewClaim would be convinient [requires intent]) [Covers a lot of use cases]
