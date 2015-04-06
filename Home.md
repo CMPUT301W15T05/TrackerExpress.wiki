@@ -34,7 +34,9 @@ US04.09.01 added 2015-03-23
 As a claimant, I want to optionally attach a geolocation to an editable expense item, so I can record where an expense was incurred.
 
 US05.01.01 updated 2015-03-23
-As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, *whether there is an attached geolocation*, and incompleteness indicator.
+As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, **whether there is an attached geolocation**, and incompleteness indicator.
+
+
 
 
 Tests to Do:
