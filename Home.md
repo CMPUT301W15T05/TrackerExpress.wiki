@@ -27,7 +27,7 @@ Roles:
 US01.07.01 added 2015-03-23
 As a claimant, I want to attach a geolocation to a destination. (Crashing on mine when attempt to do this)
 
-US02.02.01
+US02.02.01 **(DONE: SEAN)**
 As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
 (We have it backwords)
 
@@ -66,7 +66,7 @@ As a claimant, I want a submitted expense claim that was approved to be denoted 
 US07.05.01 updated 2015-03-28
 As a claimant, I want to see the name of the approver and any a list of all comment(s) from the approver, ordered by most recent first, on a returned or approved claim.
 
-US08.02.01
+US08.02.01 **(DONE:SEAN)**
 As an approver, I want the list of submitted expense claims to be sorted by starting date of travel, in order from oldest to most recent, so that older claims are considered first.
 (We have it backwords)
 
