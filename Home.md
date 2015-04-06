@@ -89,7 +89,7 @@ As a claimant, I want to view any set or attached geolocation using a map.
 
 *Other Possible TODOs:*
 
-* Ensure Startdate before Enddate
+* Ensure Startdate before Enddate - **DONE: SEAN**
 * Get rid of checkbox for edit claim tags
 
 Tests to Do:
