@@ -89,8 +89,8 @@ As a claimant, I want to view any set or attached geolocation using a map.
 
 *Other Possible TODOs:*
 
-*Ensure Startdate before Enddate
-*Get rid of checkbox for edit claim tags
+* Ensure Startdate before Enddate
+* Get rid of checkbox for edit claim tags
 
 Tests to Do:
 * Create a full claim filling in all the fields (From MainActivity would be convinient [requires intent]) [Covers a lot of use cases]
