@@ -51,7 +51,7 @@ As a claimant, I want to delete any attached photographic receipt on an editable
 US06.04.01
 As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
 
-US07.01.01
+US07.01.01 **(DONE: SEAN)**
 As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information **(except the tags)**.
 
 US07.02.01
