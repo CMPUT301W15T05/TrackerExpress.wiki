@@ -24,12 +24,17 @@ Roles:
 
 TODO:
 
-MainActivity:
+US01.07.01 added 2015-03-23
+As a claimant, I want to attach a geolocation to a destination. (Crashing on mine when attempt to do this)
 
-* TagList Tab: Update ListView when adding 
-* TagList Tab: Stop same named tags from being entered
-* ClaimList Tab: Stop same named claims from being entered
-* ClaimList Tab: Filter ClaimList based on Tags that are selected() [ Get tags from TagController and compare them to the Claim's ArrayList<Tag> ]
+US02.03.01 added 2015-03-23
+As a claimant, I want the list of expense claims to have each claim color code by the distance of its first destination geolocation to my home geolocation, so that claims for distant travel can be distinguished from claims for nearby travel. (Might be implemented but location crashes)
+
+US04.09.01 added 2015-03-23
+As a claimant, I want to optionally attach a geolocation to an editable expense item, so I can record where an expense was incurred.
+
+US05.01.01 updated 2015-03-23
+As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, *whether there is an attached geolocation*, and incompleteness indicator.
 
 
 Tests to Do:
