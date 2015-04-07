@@ -70,7 +70,7 @@ US08.02.01 **(DONE:SEAN)**
 As an approver, I want the list of submitted expense claims to be sorted by starting date of travel, in order from oldest to most recent, so that older claims are considered first.
 (We have it backwords)
 
-US08.05.01
+US08.05.01 **(DONE:RISHI)**
 As an approver, I want to view any attached photographic receipt for an expense item.
 
 US08.09.01 added 2015-02-12
