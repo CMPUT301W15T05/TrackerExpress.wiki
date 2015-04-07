@@ -91,10 +91,17 @@ As a claimant, I want to view any set or attached geolocation using a map.
 
 * Ensure Startdate before Enddate - **DONE: SEAN**
 * Get rid of checkbox for edit claim tags - **DONE: RANDY**
+* Update Gantt (including next iteration)
+* UML (Does someone know how to use a UML Generator?) - this includes non-trivial scenario documentation
+* TEST CASES!!!!!!
+* Refactoring
+* Power Use
+* Reuse Statement (make sure it includes Google API stuff and stack overflow references)
+* Demo Video and Presentation prep
 
 * Get login working
 * Toast user when trying to do internet stuff while disconnected
-* Append comments, instead of overwriting
+* Append comments, instead of overwriting **(SHOULD BE DONE: SEAN)**
 
 Tests to Do:
 * Create a full claim filling in all the fields (From MainActivity would be convinient [requires intent]) [Covers a lot of use cases]
