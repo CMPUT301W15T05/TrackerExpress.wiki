@@ -238,7 +238,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ViewClaimActivityTest
 |10| | Claimant edits fields to their desire and presses 'Save' button |
 |Exception 1| Claimant presses 'Cancel' button | |
 |1.1| Return to step 5 | |
-|| System opens up screen with list of expenses of the respective claim, with expense updated | |
+|1.2| System opens up screen with list of expenses of the respective claim, with expense updated | |
 
 ####*Use Case 8:* Delete Expense Item
 [use case 8]: #use-case-8-delete-expense-item
