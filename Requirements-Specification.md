@@ -131,18 +131,16 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 | *Participating Actors* | Claimant | |
 | *Goal* | Claimant views the comments and approver name left on a returned or approved claim | |
 | *Trigger* | Claimant Presses *View Comments* Option ||
-| *Precondition* | Claim has been returned or approved ||
+| *Precondition* | Claim has comments ||
 | *Postcondition* | Claimant knows who returned/approved their claim and why ||
 | *Basic Flow* | *System Responsibility* | *User Intention (Claimant)* |
 |1| System displays list of Claims | |
-|2| | Claimant clicks the returned or approved claim that they wish to know about |
+|2| | Claimant clicks the returned or approved claim that they wish to know about  and selects *View*|
 |3| System displays details of the claim | |
-|4| | Claimant presses the *View Comments* button | 
-|Exception 1| Claim has status of approved | |
-|1.1| Claim will not show the *Edit* option
-|5| System displays the comments left by the approver and the approver's name along with a *Done* button | |
+|4| | Claimant presses the *View Comments* button |
+|5| System displays the comments left by the approver and the approver's name along with a *Done* button in a popup | |
 |6| | Claimant presses *Done* |
-|7| System goes back to claim detail screen | |
+|7| System closes popup and goes back to claim detail screen | |
 
 ####*Use Case 5:* Submit Claim
 [use case 5]: #use-case-5-submit-claim
@@ -168,25 +166,29 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |7| System returns to the claim's details tab, and status of the claim is seen as submitted. The claim is sent to the approvers to be approved
 
 ####*Use Case 5x:* Flag Claim as Incomplete
-[use case 5x]: #use-case-5x-flag-claim-as-incomplete
+[use case 5x]: #use-case-5x-flag-expense-as-incomplete
 
  | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
-| *Goal*| Claimant flags an expense claim as incomplete | |
+| *Goal*| Claimant flags an expense item as incomplete | |
 |*Trigger* | Claimant presses *Flag Incomplete* option ||
-|*Precondition*| Claim has already been created ||
-|*Postcondition*| Claim is flagged as incomplete ||
+|*Precondition*| Claim has already been created and has an expense ||
+|*Postcondition*| Expense is flagged as incomplete ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
 |1| System displays list of claims| |
-|2| | Claimant long-clicks the claim that they wish to flag |
-|3| System displays a drop down menu containing *Edit*, *Delete*, and *Submit* buttons | |
-|4| | Claimant presses *Edit* button |
-|5| System displays the claim details with details in editable fields | | 
-|6| | Claimant checks the *Flag Incomplete* option, then *Save* |
+|2| | Claimant clicks the claim that they wish to flag |
+|3| System displays a drop down menu containing *view* and other buttons | |
+|4| | Claimant presses *View* button |
+|5| System displays the claim details| | 
+|6| | Claimant navigates to Expense tab and selects the expense |
+|7| System displays a drop down menu containing *edit expense* and other buttons | |
+|8| |Claimant selects *edit expense*|
+|9| System opens edit expense activity | |
+|10| |Claimant checks *incompleteness indicator* check box and clicks save|
+|11| System flags expense as incomplete and returns to expense list view ||
 |Exception 1| Claimant presses *Cancel* option | |
 |1.1| System returns to the list of claims screen | |
-|7| System returns to the list of claims screen, with an icon indicating the claim was flagged | |
 
 ####*Use Case 6:* Add Expense Item
 [use case 6]: #use-case-6-add-expense-item
@@ -203,13 +205,13 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ExpenseTest
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
 |1|System displays list of claims| |
 |2| | Claimant selects claim that they wish to add expense to |
-|3| System lays out list of expenses for claim | |
-|4| | Claimant presses *Add Expense* button |
+|3| System displays dropdown menu containing "add expense" | |
+|4| | Claimant presses *Add Expense* option |
 |5| System opens up screen with editable fields along with a 'Save' and 'Cancel' button | |
 |6| | Claimant adds information to fields and presses 'Save' button |
+|7| System returns to list of claims, with the new expense added | |
 |Exception 1| Claimant presses 'Cancel' button | |
-|1.1| Return to step 3 | |
-|7| System returns to list of expenses for claim, with the new claim added | |
+|1.1| Return to step 1 | |
 
 ####*Use Case 7:* Edit Expense Item
 [use case 7]: #use-case-7-edit-expense-item
