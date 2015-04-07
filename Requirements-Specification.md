@@ -244,8 +244,8 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ViewClaimActivityTest
 [use case 8]: #use-case-8-delete-expense-item
 
 JUnit Test: 
-* UI Test: TrackerExpress/TrackerExpressTestTest/src/ViewClaimActivityTest
-* Model Test: TrackerExpress/TrackerExpressTestTest/src/ExpenseTest
+ UI Test: TrackerExpress/TrackerExpressTestTest/src/ViewClaimActivityTest
+ Model Test: TrackerExpress/TrackerExpressTestTest/src/ExpenseTest
 
  | | | 
 | ------------|:---------------|:-------------|
