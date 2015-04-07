@@ -92,6 +92,10 @@ As a claimant, I want to view any set or attached geolocation using a map.
 * Ensure Startdate before Enddate - **DONE: SEAN**
 * Get rid of checkbox for edit claim tags - **DONE: RANDY**
 
+* Get login working
+* Toast user when trying to do internet stuff while disconnected
+* Append comments, instead of overwriting
+
 Tests to Do:
 * Create a full claim filling in all the fields (From MainActivity would be convinient [requires intent]) [Covers a lot of use cases]
 * Create a full expense filling in all the fields (From ViewClaim would be convinient [requires intent]) [Covers a lot of use cases]
