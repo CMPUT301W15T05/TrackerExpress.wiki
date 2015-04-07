@@ -477,6 +477,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 
 ####*Use Case 18:* Create Account with Location
 [use case 18]: #use-case-18-create-account-with-location
+
 | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
