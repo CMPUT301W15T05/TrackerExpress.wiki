@@ -31,13 +31,13 @@ US02.02.01 **(DONE: SEAN)**
 As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
 (We have it backwords)
 
-US02.03.01 added 2015-03-23
+US02.03.01 added 2015-03-23 
 As a claimant, I want the list of expense claims to have each claim color code by the distance of its first destination geolocation to my home geolocation, so that claims for distant travel can be distinguished from claims for nearby travel. (Might be implemented but location crashes)
 
 US04.09.01 added 2015-03-23 **(DONE:SEAN)**
 As a claimant, I want to optionally attach a geolocation to an editable expense item, so I can record where an expense was incurred.
 
-US05.01.01 updated 2015-03-23
+US05.01.01 updated 2015-03-23 **(DONE:SEAN)**
 As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, **whether there is an attached geolocation**, and incompleteness indicator.
 
 US06.02.01 
@@ -84,7 +84,7 @@ As a claimant, I want to make and work on expense claims and items while offline
 US10.01.01 added 2015-03-23
 As a claimant, I want to set my home geolocation.
 
-US10.03.01 added 2015-03-23
+US10.03.01 added 2015-03-23 
 As a claimant, I want to view any set or attached geolocation using a map.
 
 *Other Possible TODOs:*
