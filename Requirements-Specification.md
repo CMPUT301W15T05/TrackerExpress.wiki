@@ -489,13 +489,13 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |2| | Claimant enters in account info and clicks ok|
 |3| System prompts to input home location | |
 |4| | Claimant selects ok|
-|5| System opens map activity (See Use Case 19)||
+|5| System opens map activity (See Use Case 19)| |
 |6| |User selects location (See Use Case 19)| 
-|7| System Creates account||
+|7| System Creates account| |
 |Exception 1| Password or email invalid| |
 |1.1| Display error and return to step 2 | |
-|Exception 2| Email already exists||
-|2.1| Display error and return to step2 ||
+|Exception 2| Email already exists| |
+|2.1| Display error and return to step2 | |
 
 ####*Use Case 19:* Add Location
 [use case 19]: #use-case-19-add-location
