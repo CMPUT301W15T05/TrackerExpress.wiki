@@ -5,3 +5,5 @@ We also reduced power consumption in some areas by doing a fewer number of I/O o
 
 Energy consumption Prediction:
 Your application's energy consumption seems to have changed significantly since the last recorded commit
+
+Our report can be found here: [https://github.com/CMPUT301W15T05/TrackerExpress/blob/master/report.html](https://github.com/CMPUT301W15T05/TrackerExpress/blob/master/report.html)
