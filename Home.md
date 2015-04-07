@@ -40,11 +40,11 @@ As a claimant, I want to optionally attach a geolocation to an editable expense 
 US05.01.01 updated 2015-03-23
 As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, **whether there is an attached geolocation**, and incompleteness indicator.
 
-US06.02.01
+US06.02.01 
 As a claimant, I want to view any attached photographic receipt for an expense item. 
 (Can't view photo without going to edit Expense, not sure if this is an issue)
 
-US06.03.01
+US06.03.01 **(DONE: RANDY)**
 As a claimant, I want to delete any attached photographic receipt on an editable expense item, so that unclear images can be re-taken.
 (Can't delete photo without taking new one (not sure if this is an issue)
 
@@ -54,13 +54,13 @@ As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
 US07.01.01 **(DONE: SEAN)**
 As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information **(except the tags)**.
 
-US07.02.01
+US07.02.01 **(DONE: PARASH)**
 As a claimant, I want a visual warning when trying to submit an expense claim when there are fields with missing values or there are any incompleteness indicators on the expense items.
 
-US07.03.01
+US07.03.01 
 As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.
 
-US07.04.01
+US07.04.01 **(DONE: SEAN)**
 As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).
 
 US07.05.01 updated 2015-03-28
