@@ -24,7 +24,7 @@ Roles:
 
 **TODO:**
 
-US01.07.01 added 2015-03-23
+US01.07.01 **(DONE: JESSE)**
 As a claimant, I want to attach a geolocation to a destination. (Crashing on mine when attempt to do this)
 
 US02.02.01 **(DONE: SEAN)**
