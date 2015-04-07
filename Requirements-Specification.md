@@ -478,7 +478,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 ####*Use Case 18:* Create Account with Location
 [use case 18]: #use-case-18-create-account-with-location
 
-| | | 
+ | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant creates a new account| |
@@ -501,7 +501,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 ####*Use Case 19:* Add Location
 [use case 19]: #use-case-19-add-location
 
-| | | 
+ | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant selects a geolocation from map| |
@@ -519,7 +519,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 ####*Use Case 20:* Add Location
 [use case 20]: #use-case-20-add-location
 
-| | | 
+ | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant selects a geolocation from map| |
