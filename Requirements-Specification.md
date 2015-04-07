@@ -21,6 +21,9 @@ Overview
 15 | [Rename tag][use case 15] | 3.2
 16 | [Delete tag][use case 16] | 3.2
 17 | [Approve claim][use case 17] | 8.1 - 8.6, 8.8
+18 | [Create Account with Location][use case 18] |  10.1
+19 | [Add Location][use case 19] | 10.2
+20 | [View Location][use case 20] | 10.3
  | Unassigned user stories | 1.6, 4.8, 6.4, 9.1
 
 **Who's doing each case:**  
@@ -471,3 +474,61 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |1.4| |Approver selects 'No' |
 |1.5| Go to step 3 | |
 |5| System returns to list of Submitted Claims with recently approved claim marked as approved, so it will not be re-sent to claimant. Claim is sent to claimant | |
+
+####*Use Case 18:* Create Account with Location
+[use case 18]: #use-case-18-create-account-with-location
+| | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant creates a new account| |
+|*Trigger* | Claimant presses Create Account||
+|*Precondition*| Claimant has email, password in mind||
+|*Postcondition*| Claimant receives new account ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays Create Account Activity| |
+|2| | Claimant enters in account info and clicks ok|
+|3| System prompts to input home location | |
+|4| | Claimant selects ok|
+|5| System opens map activity (See Use Case 19)||
+|6| |User selects location (See Use Case 19)| 
+|7| System Creates account||
+|Exception 1| Password or email invalid| |
+|1.1| Display error and return to step 2 | |
+|Exception 2| Email already exists||
+|2.1| Display error and return to step2 ||
+
+####*Use Case 19:* Add Location
+[use case 19]: #use-case-19-add-location
+
+| | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant selects a geolocation from map| |
+|*Trigger* | Claimant chooses to add location (eg. from expense)||
+|*Precondition*| Claimant has location in mind, App has connectivity||
+|*Postcondition*| Claimant receives location ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays Map with search bar| |
+|2||Claimant searches for location by name|
+|3|System displays search result by going to location on map||
+|4||Claimant selects exact location on map|
+|5|System prompts for confirmation||
+|6|Claimant confirms location||
+
+####*Use Case 20:* Add Location
+[use case 20]: #use-case-20-add-location
+
+| | | 
+| ------------|:---------------|:-------------|
+| *Participating Actors*| Claimant| |
+| *Goal*| Claimant selects a geolocation from map| |
+|*Trigger* | Claimant chooses to add location (eg. from expense)||
+|*Precondition*| Claimant has location in mind, App has connectivity||
+|*Postcondition*| Claimant receives location ||
+|*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
+|1|System displays Map with search bar| |
+|2||Claimant searches for location by name|
+|3|System displays search result by going to location on map||
+|4||Claimant selects exact location on map|
+|5|System prompts for confirmation||
+|6|Claimant confirms location||
