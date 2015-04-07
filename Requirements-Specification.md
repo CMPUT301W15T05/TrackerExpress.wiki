@@ -68,16 +68,16 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |*Postcondition*| Claim is changed to user's desire ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
 |1|System displays list of Claims| |
-|2| | Claimant long clicks Claim that they wish to edit|
-|3| System displays a drop down menu containing 'Edit' and 'Delete' button| |
+|2| | Claimant clicks Claim that they wish to edit|
+|3| System displays a drop down menu containing 'Edit','Delete', and other options| |
 |4| | Claimant presses the 'Edit' button|
-|5| System opens up pop up screen with claim details already in editable fields along with a 'Save' and 'Cancel' button | |
+|5| System opens up edit claim screen with claim details already in editable fields along with a 'Save' and 'Cancel' button | |
+|6| | Claimant edits fields to their desire and presses 'Save' button |
+|7| System opens up screen with list of claims, with claim updated by the order of date of travel| |
 |Exception 1| Claim status is either *Submitted* or *Approved*
 |1.1| Only the tags for the claim can be edited; the other fields are grayed out and cannot be edited
-|6| | Claimant edits fields to their desire and presses 'Save' button |
 |Exception 2| Claimant presses 'Cancel' button | |
 |2.1| Return to step 1 | |
-|7| System opens up screen with list of claims, with claim updated by the order of date of travel| |
 
 ####*Use Case 3:* Delete claim
 [use case 3]: #use-case-3-delete-claim
@@ -89,12 +89,12 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 | *Participating Actors*| Claimant||
 | *Goal*| Claimant deletes an existing claim||
 |*Trigger* | Claimant Presses 'Delete Claim' Option||
-|*Precondition*| Claim exists/created already (it is shown in the claims listview)||
+|*Precondition*| Claim exists/created already (it is shown in the claims list view), status is IN_PROGRESS||
 |*Postcondition*| Claim is deleted (listview no longer displays the claim) ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
 |1|System displays list of Claims| |
-|2| | Claimant long clicks the Claim that they wish to delete|
-|3| System displays a drop down menu containing Edit and Delete button| |
+|2| | Claimant clicks the Claim that they wish to delete|
+|3| System displays a drop down menu containing Edit, Delete, and other options| |
 |4| | Claimant click on the Delete button|
 |5| System opens pop up dialog with 'cancel' and 'Ok' option| |
 |6| | Claimant presses 'Ok' option |
@@ -114,14 +114,14 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |*Postcondition*| Claim is changed and ready to be resubmitted ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
 |1|System displays list of Claims| |
-|2| | Claimant long clicks the returned Claim that they wish to edit|
-|3| System displays a drop down menu containing *Edit* and *Delete* buttons| |
+|2| | Claimant clicks the returned Claim that they wish to edit|
+|3| System displays a drop down menu containing *Edit* and other buttons| |
 |4| | Claimant presses the *Edit* button|
-|5| System opens up screen with claim details already in editable fields along with a *Save*, *Cancel*, and *View Comments* button | |
+|5| System opens up screen with claim details already in editable fields along with a *Save* and *Cancel*button| |
 |6| | Claimant changes necessary fields and presses *Save* button | 
+|7| System goes back to list of claims screen, with edited claim updated | |
 |Exception 1| Claimant presses 'Cancel' button | |
 |1.1| Return to step 1 | |
-|7| System goes back to list of claims screen, with edited claim updated | |
 
 ####*Use Case 4x:* View Comments and Approver Name on Approved/Returned Claim
 [use case 4x]: #use-case-4x-view-comments-and-approver-name-on-approvedreturned-claim
