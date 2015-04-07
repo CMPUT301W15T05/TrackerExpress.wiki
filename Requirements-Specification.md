@@ -282,14 +282,11 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |*Basic Flow*| *System Responsibility*| *User Intention (Approver)*|
 |1| System displays list of Submitted Claims| |
 |2| | Approver clicks claim they wish to view |
-|3| System shows screen with the claim's details, a comment box, a 'Return Claim' button and a 'Approve Claim' button | |
-|4| | Approver reads over claim and its expenses, then places his/her comments in the comment box, and then presses the 'Return Claim' button |
+|3| System shows dropdown with options 'Return Claim','Approve Claim', and 'View Claim' button | |
+|4| | Approver presses the 'Return Claim' button, and then places his/her comments in the comment box that appears in a popup |
 |Exception 1| Approver does not fill in comment box | |
-|1.1| System asks if approver is sure they want leave the comment box blank and displays 'Yes' and 'No' buttons ||
-|1.2| |Approver selects 'Yes' |
-|1.3| Go to step 5 | |
-|1.4| |Approver selects 'No' |
-|1.5| Go to step 3 | |
+|1.1| System displays "Comment Required"||
+|1.2| Go to step 3 | |
 |5| System returns to list of Submitted Claims with recently returned claim marked as returned, so it cannot be sent to claimant again. The claim is sent to the claimant | |
 
 ####*Use Case 10:* Add Receipt to Expense Item
