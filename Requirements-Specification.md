@@ -228,15 +228,17 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/ViewClaimActivityTest
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
 |1|System displays list of Claims| |
 |2| | Claimant clicks Claim that contains the expense they wish to edit|
-|3| System lays out list of expenses of claim | |
-|4| | Claimant long presses expense they wish to edit|
-|5| System opens up menu with 'Edit Expense' and 'Delete Expense' options | |
-|6| | Claimant presses 'Edit Expense' option |
-|7| System opens up screen with expense details already in editable fields along with a 'Save' and 'Cancel' button | |
-|8| | Claimant edits fields to their desire and presses 'Save' button |
+|3| System displays dropdown menu including "view"||
+|4| |Claimant clicks on "view"|
+|5| System goes to view claim activity||
+|6| |Claimant navigates to expense tab and selects desired expense|
+|7| System opens up menu with 'Edit Expense' and 'Delete Expense' options | |
+|8| | Claimant presses 'Edit Expense' option |
+|9| System opens up screen with expense details already in editable fields along with a 'Save' and 'Cancel' button | |
+|10| | Claimant edits fields to their desire and presses 'Save' button |
 |Exception 1| Claimant presses 'Cancel' button | |
-|1.1| Return to step 3 | |
-|9| System opens up screen with list of expenses of the respective claim, with expense updated | |
+|1.1| Return to step 5 | |
+|| System opens up screen with list of expenses of the respective claim, with expense updated | |
 
 ####*Use Case 8:* Delete Expense Item
 [use case 8]: #use-case-8-delete-expense-item
