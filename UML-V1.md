@@ -1,1 +1,0 @@
-![our uml](http://i.imgur.com/k2gsXDd.png)
