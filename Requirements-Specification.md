@@ -516,20 +516,15 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |5|System prompts for confirmation||
 |6||Claimant confirms location|
 
-####*Use Case 20:* Add Location
-[use case 20]: #use-case-20-add-location
+####*Use Case 20:* View Location
+[use case 20]: #use-case-20-view-location
 
  | | | 
 | ------------|:---------------|:-------------|
 | *Participating Actors*| Claimant| |
 | *Goal*| Claimant selects a geolocation from map| |
-|*Trigger* | Claimant chooses to add location (eg. from expense)||
-|*Precondition*| Claimant has location in mind, App has connectivity||
-|*Postcondition*| Claimant receives location ||
+|*Trigger* | Claimant chooses to view location (eg. from expense)||
+|*Precondition*| Item selected has location||
+|*Postcondition*| Claimant views location on map ||
 |*Basic Flow*| *System Responsibility*| *User Intention (Claimant)*|
-|1|System displays Map with search bar| |
-|2||Claimant searches for location by name|
-|3|System displays search result by going to location on map||
-|4||Claimant selects exact location on map|
-|5|System prompts for confirmation||
-|6|Claimant confirms location||
+|1|System displays Map with location focused| |
