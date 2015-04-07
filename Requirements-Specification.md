@@ -513,7 +513,7 @@ JUnit Test: TrackerExpress/TrackerExpressTestTest/src/MainActivityTest
 |3|System displays search result by going to location on map||
 |4||Claimant selects exact location on map|
 |5|System prompts for confirmation||
-|6|Claimant confirms location||
+|6||Claimant confirms location|
 
 ####*Use Case 20:* Add Location
 [use case 20]: #use-case-20-add-location
